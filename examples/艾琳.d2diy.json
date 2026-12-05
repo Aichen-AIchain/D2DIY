@@ -1,0 +1,418 @@
+{
+  "说明": "D2DIY 设计文件。前面的文字内容可以直接修改；图片数据统一放在文件末尾的 images 里，请不要改动。",
+  "meta": {
+    "author": "",
+    "format": "d2diy",
+    "version": 2,
+    "iconMask": {
+      "on": false,
+      "color": "#3a7bd5",
+      "alpha": 0.35,
+      "mode": "color"
+    },
+    "showIcons": true,
+    "showNotes": true,
+    "loreFont": "kai",
+    "toolCredit": true,
+    "wm": {
+      "on": false,
+      "text": "",
+      "mode": "corner",
+      "opacity": 0.45
+    }
+  },
+  "hero": {
+    "name": "艾琳",
+    "title": "霜烬术士",
+    "portrait": "",
+    "portraitSrc": "",
+    "portraitEdit": null,
+    "portraitMode": "banner",
+    "primary": "int",
+    "attackType": "远程",
+    "roles": "核心, 控制, 爆发",
+    "str": [
+      19,
+      2.2
+    ],
+    "agi": [
+      17,
+      1.6
+    ],
+    "int": [
+      25,
+      3.4
+    ],
+    "baseDmg": [
+      24,
+      30
+    ],
+    "baseArmor": 0,
+    "magicRes": 25,
+    "moveSpeed": 295,
+    "attackRange": 575,
+    "bat": 1.7,
+    "baseAS": 100,
+    "projSpeed": 900,
+    "turnRate": 0.6,
+    "visionDay": 1800,
+    "visionNight": 800,
+    "baseHp": 200,
+    "baseHpRegen": 0.25,
+    "baseMana": 75,
+    "baseManaRegen": 0,
+    "hp": "",
+    "mana": "",
+    "hpRegen": "",
+    "manaRegen": "",
+    "facets": [
+      {
+        "name": "霜之心",
+        "color": "blue",
+        "icon": "snowflake",
+        "desc": "霜火飞弹的减速效果提高 **15%**，且持续时间 +**1** 秒。"
+      },
+      {
+        "name": "烬之魂",
+        "color": "red",
+        "icon": "nuke",
+        "desc": "寒焰护盾破碎时，对周围 **300** 范围内的敌人造成 **120** 点魔法伤害。"
+      }
+    ],
+    "talents": [
+      {
+        "lv": 25,
+        "left": "永冬降临冷却时间 -30秒",
+        "right": "霜火飞弹弹射次数 +2"
+      },
+      {
+        "lv": 20,
+        "left": "+200 施法距离",
+        "right": "寒焰护盾吸收量 +150"
+      },
+      {
+        "lv": 15,
+        "left": "+12% 技能增强",
+        "right": "冰封路径冻结时间 +0.6秒"
+      },
+      {
+        "lv": 10,
+        "left": "+250 生命值",
+        "right": "+1.5 魔法恢复"
+      }
+    ],
+    "lore": "她出生在北境冰原与火山交界的峡谷里，自幼便能同时听见冰川的低语与岩浆的咆哮。长老们说，冰与火不可同存于一身——艾琳用一生证明他们错了。"
+  },
+  "abilities": [
+    {
+      "id": "8jd666e",
+      "kind": "innate",
+      "key": "",
+      "name": "余烬之心",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "被动",
+      "affects": "自身",
+      "dmgType": "magical",
+      "pierce": "",
+      "dispel": "",
+      "breakable": "",
+      "desc": "艾琳每施放一次技能，便获得一层 **余烬**。每层余烬使她的下一次攻击额外造成魔法伤害，攻击后消耗全部层数。",
+      "notes": "",
+      "values": [
+        {
+          "label": "每层额外伤害",
+          "val": "12"
+        },
+        {
+          "label": "最大层数",
+          "val": "5"
+        }
+      ],
+      "cooldown": "",
+      "mana": "",
+      "hpcost": "",
+      "castRange": "",
+      "aghsTag": "新技能",
+      "scepter": "",
+      "shard": "",
+      "lore": ""
+    },
+    {
+      "id": "bvfnjwp",
+      "kind": "basic",
+      "key": "Q",
+      "name": "霜火飞弹",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "单位目标",
+      "affects": "敌方单位",
+      "dmgType": "magical",
+      "pierce": "否",
+      "dispel": "是",
+      "breakable": "",
+      "desc": "发射一枚冰火交织的飞弹，对目标造成伤害并使其 **减速**，随后弹射至附近的另一名敌人。",
+      "notes": "",
+      "values": [
+        {
+          "label": "伤害",
+          "val": "90 / 160 / 230 / 300",
+          "style": "magical"
+        },
+        {
+          "label": "减速",
+          "val": "20% / 25% / 30% / 35%"
+        },
+        {
+          "label": "减速持续时间",
+          "val": "2"
+        },
+        {
+          "label": "弹射次数",
+          "val": "1 / 2 / 3 / 4"
+        }
+      ],
+      "cooldown": "12 / 11 / 10 / 9",
+      "mana": "100 / 110 / 120 / 130",
+      "hpcost": "",
+      "castRange": "700",
+      "aghsTag": "新技能",
+      "scepter": "",
+      "shard": "",
+      "lore": "“火焰之中，亦藏寒意。”"
+    },
+    {
+      "id": "yjtk1uq",
+      "kind": "basic",
+      "key": "W",
+      "name": "冰封路径",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "点目标",
+      "affects": "敌方单位",
+      "dmgType": "magical",
+      "pierce": "否",
+      "dispel": "仅强驱散",
+      "breakable": "",
+      "desc": "沿指定方向冻结出一条冰封之路，路径上的敌人被 **冻结**。艾琳在路径上移动时获得额外移动速度。",
+      "notes": "",
+      "values": [
+        {
+          "label": "冻结时间",
+          "val": "1 / 1.4 / 1.8 / 2.2"
+        },
+        {
+          "label": "路径长度",
+          "val": "1200"
+        },
+        {
+          "label": "移速加成",
+          "val": "20%"
+        }
+      ],
+      "cooldown": "18 / 16 / 14 / 12",
+      "mana": "110",
+      "hpcost": "",
+      "castRange": "1200",
+      "aghsTag": "新技能",
+      "scepter": "",
+      "shard": "",
+      "lore": ""
+    },
+    {
+      "id": "oovi3s8",
+      "kind": "basic",
+      "key": "E",
+      "name": "寒焰护盾",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "单位目标 / 自动施放",
+      "affects": "友方单位",
+      "dmgType": "",
+      "pierce": "对友无视，对敌无效",
+      "dispel": "无法驱散",
+      "breakable": "",
+      "desc": "为一名友方单位施加护盾，吸收受到的伤害。护盾破碎时释放一圈冰霜新星。",
+      "notes": "护盾吸收的伤害不受魔法抗性影响。\n同一目标身上的寒焰护盾不会叠加，重复施放会刷新吸收量。",
+      "values": [
+        {
+          "label": "伤害吸收",
+          "val": "120 / 200 / 280 / 360"
+        },
+        {
+          "label": "持续时间",
+          "val": "12"
+        }
+      ],
+      "cooldown": "20 / 18 / 16 / 14",
+      "mana": "90 / 100 / 110 / 120",
+      "hpcost": "",
+      "castRange": "600",
+      "aghsTag": "新技能",
+      "scepter": "",
+      "shard": "",
+      "lore": ""
+    },
+    {
+      "id": "a9w4aou",
+      "kind": "ult",
+      "key": "R",
+      "name": "永冬降临",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "点目标 / 持续施法",
+      "affects": "敌方单位",
+      "dmgType": "magical",
+      "pierce": "是",
+      "dispel": "",
+      "breakable": "",
+      "desc": "召唤一场暴风雪，区域内的敌人每秒受到伤害。持续停留在风暴中的敌人将被逐渐 **完全冻结**。",
+      "notes": "",
+      "values": [
+        {
+          "label": "每秒伤害",
+          "val": "100 / 160 / 220",
+          "style": "magical"
+        },
+        {
+          "label": "作用范围",
+          "val": "600",
+          "style": "aoe"
+        },
+        {
+          "label": "持续时间",
+          "val": "6",
+          "style": "scepter"
+        },
+        {
+          "label": "完全冻结所需时间",
+          "val": "3"
+        }
+      ],
+      "cooldown": "120 / 100 / 80",
+      "mana": "250 / 350 / 450",
+      "hpcost": "",
+      "castRange": "",
+      "aghsTag": "新技能",
+      "scepter": "暴风雪改为跟随艾琳移动，持续时间增加 **2** 秒。",
+      "shard": "",
+      "lore": "北境的长夜，往往始于一场无声的雪。"
+    },
+    {
+      "id": "wtip9tu",
+      "kind": "shard",
+      "key": "D",
+      "name": "霜晶棱镜",
+      "icon": "",
+      "iconSrc": "",
+      "iconEdit": null,
+      "behavior": "点目标",
+      "affects": "敌方单位",
+      "dmgType": "magical",
+      "pierce": "否",
+      "dispel": "是",
+      "breakable": "",
+      "desc": "在目标位置凝结一块霜晶棱镜。艾琳的霜火飞弹命中棱镜附近的敌人时，会被折射到范围内的另一名敌人。",
+      "notes": "",
+      "values": [
+        {
+          "label": "作用范围",
+          "val": "350",
+          "style": "aoe"
+        },
+        {
+          "label": "持续时间",
+          "val": "6"
+        },
+        {
+          "label": "折射伤害",
+          "val": "60%"
+        }
+      ],
+      "cooldown": "24",
+      "mana": "75",
+      "hpcost": "",
+      "castRange": "900",
+      "aghsTag": "新技能",
+      "scepter": "",
+      "shard": "",
+      "lore": ""
+    }
+  ],
+  "summons": [
+    {
+      "id": "5a4rmk4",
+      "name": "冰霜幼龙",
+      "source": "永冬降临",
+      "unitType": "unit",
+      "attackType": "远程",
+      "portrait": "",
+      "portraitSrc": "",
+      "portraitEdit": null,
+      "portraitMode": "banner",
+      "primary": "str",
+      "str": [
+        10,
+        0
+      ],
+      "agi": [
+        10,
+        0
+      ],
+      "int": [
+        10,
+        0
+      ],
+      "hp": "400 / 550 / 700",
+      "hpRegen": "2",
+      "mana": "",
+      "manaRegen": "",
+      "damage": "28-32 / 40-44 / 52-56",
+      "bat": "1.6",
+      "attackRange": "450",
+      "armor": "2 / 3 / 4",
+      "magicRes": "25%",
+      "moveSpeed": "320",
+      "vision": "800 / 800",
+      "duration": "20",
+      "bountyGold": "30 / 40 / 50",
+      "bountyXp": "20",
+      "abilities": [
+        {
+          "id": "mqr6a6a",
+          "name": "寒霜吐息",
+          "icon": "",
+          "iconSrc": "",
+          "iconEdit": null,
+          "desc": "攻击会使目标减速 **15%**，持续 **1** 秒。"
+        }
+      ],
+      "desc": "永冬降临持续期间，暴风雪中心每 **6** 秒凝结出一只冰霜幼龙，协助艾琳作战。"
+    }
+  ],
+  "layout": {
+    "mode": "auto",
+    "cols": 2,
+    "heroPos": "left",
+    "align": "masonry",
+    "gap": 16,
+    "order": [],
+    "hidden": [],
+    "snap": true,
+    "free": {
+      "items": {}
+    }
+  },
+  "ui": {
+    "tab": "all",
+    "sel": 1,
+    "ssel": 0,
+    "level": 0
+  },
+  "images": {}
+}

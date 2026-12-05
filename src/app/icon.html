@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:transparent;overflow:hidden}
+svg{display:block;position:fixed;left:0;top:0}
+</style></head><body>
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3038"/><stop offset="1" stop-color="#0d1013"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc9c"/><stop offset=".55" stop-color="#c99a45"/><stop offset="1" stop-color="#7e5a22"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c983"/><stop offset="1" stop-color="#6b4c1c"/></linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="url(#bg)" stroke="url(#rim)" stroke-width="10"/>
+  <rect x="24" y="24" width="208" height="208" rx="32" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="3"/>
+  <text x="128" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="112" fill="url(#gold)" stroke="#1a1206" stroke-width="3" letter-spacing="-4">D2</text>
+  <rect x="58" y="172" width="140" height="40" rx="8" fill="#c99a45"/>
+  <text x="128" y="203" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="32" fill="#14100a" letter-spacing="6">DIY</text>
+</svg>
+<script>const s = +location.hash.slice(1) || 256, v = document.querySelector("svg"); v.setAttribute("width", s); v.setAttribute("height", s);</script>
+</body></html>

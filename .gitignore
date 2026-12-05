@@ -1,0 +1,11 @@
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 构建产物：exe 通过 GitHub Releases 发布，不放进仓库
+*.exe
+*.zip
+
+# 构建依赖（体积大，按 README 说明自行下载）
+src/vendor/webview2/
