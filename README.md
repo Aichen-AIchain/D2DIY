@@ -65,5 +65,8 @@
 ## 作者
 
 **艾辰あ** · [B站主页](https://space.bilibili.com/3432553)
+交流群：QQ群 1047875717
+
+支持我请前往爱发电：<https://afdian.com/a/AIchain>
 
 开发协助：Claude（Anthropic）
